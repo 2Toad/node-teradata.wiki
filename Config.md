@@ -12,11 +12,11 @@ The node-teradata constructor requires a config object:
 | keepalive   | object | Keep Alive config                                                                                                              | undefined |
 
 ## keepalive Properties
-| Property | Type    | Details                                             | Default    |
-|----------|---------|-----------------------------------------------------|------------|
-| interval | number  | The number of milliseconds between query executions | 60000      |
-| query    | string  | The query to execute on the connetion               | `SELECT 1` |
-| enabled  | boolean | When `false` the query is not executed              | false      |
+| Property | Type    | Details                                             | Default       |
+|----------|---------|-----------------------------------------------------|---------------|
+| interval | number  | The number of milliseconds between query executions | 60000         |
+| query    | string  | The query to execute on the connetion               | SELECT&nbsp;1 |
+| enabled  | boolean | When `false` the query is not executed              | false         |
 
 # Example
 ```js
